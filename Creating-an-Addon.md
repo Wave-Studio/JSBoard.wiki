@@ -1,0 +1,1 @@
+Addons are currently unsupported and don't have any API to hook into. Stay tuned on our [discord](https://discord.gg/jV5Jvt7z) for updates!
